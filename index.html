@@ -1,70 +1,323 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Политика конфиденциальности / Privacy Policy — EasyHz</title>
-    <style>
-        body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; color: #222; max-width: 800px; margin: 0 auto; padding: 20px; background: #f4f6f8; }
-        .card { background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); margin-bottom: 24px; }
-        h1 { font-size: 22px; margin-top: 0; color: #111; }
-        h2 { font-size: 17px; margin-top: 20px; color: #1a1a1a; border-bottom: 1px solid #eee; padding-bottom: 4px; }
-        p, li { font-size: 14.5px; }
-        .date { color: #666; font-size: 13px; margin-bottom: 16px; }
-        a { color: #0066cc; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности / Privacy Policy — EasyHz</title>
+<meta name="description" content="Политика конфиденциальности приложения EasyHz (Конструктор шума). Приложение без рекламы, без интернета и без сбора данных. / EasyHz privacy policy: no ads, no internet, no data collection.">
+<meta property="og:title" content="Политика конфиденциальности / Privacy Policy — EasyHz">
+<meta property="og:description" content="EasyHz не собирает персональные данные. Без рекламы, без интернета. / EasyHz collects no personal data. No ads, no internet.">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --bg: #f6f0e4;
+    --card: #fffdf8;
+    --ink: #2c2218;
+    --muted: #6d5f4e;
+    --accent: #b97f2e;
+    --accent-soft: #f5b04c;
+    --line: #e7dcc8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    background:
+      radial-gradient(1100px 500px at 85% -10%, #f3e3c4 0%, transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, #efe3cf 0%, transparent 55%),
+      var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    padding: 32px 16px 64px;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; }
+
+  header.site {
+    text-align: center;
+    margin-bottom: 26px;
+  }
+  .badge {
+    display: inline-block;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    letter-spacing: .14em;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--accent);
+    border: 1.5px solid var(--accent-soft);
+    border-radius: 999px;
+    padding: 5px 16px;
+    background: #fff8ea;
+  }
+  header.site h1 {
+    font-size: clamp(22px, 5vw, 32px);
+    margin: 14px 0 6px;
+    font-weight: normal;
+  }
+  header.site .sub {
+    color: var(--muted);
+    font-size: 15px;
+    font-style: italic;
+  }
+  nav.jump {
+    text-align: center;
+    margin: 18px 0 28px;
+  }
+  nav.jump a {
+    display: inline-block;
+    margin: 4px 6px;
+    padding: 8px 22px;
+    border-radius: 999px;
+    border: 1.5px solid var(--line);
+    background: var(--card);
+    color: var(--accent);
+    text-decoration: none;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    font-size: 14px;
+    transition: all .18s ease;
+  }
+  nav.jump a:hover { border-color: var(--accent-soft); background: #fff6e6; }
+
+  section.doc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: clamp(22px, 5vw, 40px);
+    box-shadow: 0 12px 34px rgba(120, 90, 40, .10);
+    margin-bottom: 28px;
+  }
+  section.doc h2 {
+    font-size: clamp(19px, 4vw, 24px);
+    font-weight: normal;
+    border-bottom: 2px solid var(--accent-soft);
+    padding-bottom: 10px;
+    margin-bottom: 6px;
+  }
+  .effective {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  section.doc h3 {
+    font-size: 17px;
+    margin: 22px 0 8px;
+    color: var(--accent);
+  }
+  section.doc p, section.doc li { font-size: 15.5px; }
+  section.doc p { margin: 10px 0; }
+  section.doc ul { margin: 10px 0 10px 22px; }
+  section.doc li { margin: 7px 0; }
+  strong { color: #4a3a24; }
+  a { color: var(--accent); }
+  a:hover { color: #8f6120; }
+  .note {
+    background: #fdf3dd;
+    border-left: 4px solid var(--accent-soft);
+    border-radius: 0 12px 12px 0;
+    padding: 12px 18px;
+    margin: 16px 0;
+    font-size: 15px;
+  }
+  .pill-no {
+    display: inline-block;
+    background: #eef5ea;
+    color: #47603a;
+    border: 1px solid #cfe0c2;
+    border-radius: 999px;
+    padding: 2px 12px;
+    font-size: 13px;
+    margin: 2px 3px 2px 0;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  footer.site {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13.5px;
+    margin-top: 8px;
+  }
+  footer.site .rule {
+    width: 90px; height: 2px; background: var(--accent-soft);
+    margin: 0 auto 14px; border-radius: 2px;
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    section.doc { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; }
+    nav.jump { display: none; }
+  }
+</style>
 </head>
 <body>
+<div class="wrap">
 
-<div class="card">
-    <h1>Политика конфиденциальности приложения «EasyHz»</h1>
-    <div class="date">Дата вступления в силу: 17 декабря 2026 г.</div>
-    <p>Настоящая Политика описывает порядок обработки информации в мобильном приложении <strong>«EasyHz — Sound Mixer & Noise»</strong> (далее — «Приложение»), предоставляемом самозанятым разработчиком <strong>Дышековым Русланом Мухамедовичем</strong>.</p>
+  <header class="site">
+    <div class="badge">E A S Y H Z</div>
+    <h1>Политика конфиденциальности<br>Privacy Policy</h1>
+    <div class="sub">Приложение «EasyHz» (в магазинах — «Конструктор шума») · the EasyHz app</div>
+  </header>
 
-    <h2>1. Обрабатываемые данные</h2>
+  <nav class="jump">
+    <a href="#ru">🇷🇺 Русский</a>
+    <a href="#en">🇬🇧 English</a>
+    <a href="/cdn-cgi/l/email-protection#1f7b666c777a7470697b7e69767b5f667e717b7a67316d6a">✉ <span class="__cf_email__" data-cfemail="e88c919b808d83879e8c899e818ca89189868c8d90c69a9d">[email&#160;protected]</span></a>
+  </nav>
+
+  <!-- ================= RU ================= -->
+  <section class="doc" id="ru" lang="ru">
+    <h2>Политика конфиденциальности приложения «EasyHz»</h2>
+    <div class="effective">Редакция от 21 декабря 2026 г. · Действует с 21 декабря 2026 г.</div>
+
+    <p>Настоящая Политика описывает порядок обработки информации в мобильном приложении
+    <strong>«EasyHz»</strong> (в магазинах приложений — <strong>«Конструктор шума»</strong>;
+    далее — «Приложение»), предоставляемом самозанятым разработчиком
+    <strong>Дышековым Русланом Мухамедовичем</strong>.</p>
+
+    <div class="note">
+      <strong>Коротко:</strong> Приложение не собирает персональные данные, работает без
+      интернета и без рекламы. Всё, что вы создаёте, хранится только на вашем устройстве.
+    </div>
+
+    <h3>1. Какие данные обрабатывает Приложение</h3>
+    <p>Приложение <strong>не собирает и не передаёт персональные данные</strong>. Всё, что вы
+    делаете в Приложении — звуковые миксы, пресеты, таймеры, настройки, выбор языка и темы —
+    хранится <strong>локально на вашем устройстве</strong> (во внутренней памяти Приложения)
+    и никуда не отправляется.</p>
     <ul>
-        <li><strong>Аудио и пользовательские настройки:</strong> Приложение работает полностью автономно. Все звуковые слои синтезируются алгоритмами в реальном времени на вашем устройстве. Приложение не записывает звук с микрофона, не имеет собственного сервера и не передаёт ваши сохранённые миксы (они хранятся только локально в памяти устройства).</li>
-        <li><strong>Рекламные данные (Рекламная сеть Яндекса):</strong> Для бесплатного доступа в Приложение встроен SDK Яндекс Мобильной Рекламы (Yandex Mobile Ads). В зависимости от выбранных вами настроек согласия (GDPR) в Приложении, модуль может автоматически собирать обезличенные технические данные: рекламный идентификатор (AAID), IP-адрес (для определения региона без точной геолокации), модель устройства, версию ОС и статистику показов рекламы.</li>
+      <li>Нет аккаунта и нет сервера Приложения.</li>
+      <li>Нет аналитики, трекеров и рекламных SDK.</li>
+      <li>Весь звук синтезируется алгоритмами в реальном времени на устройстве —
+        без записей и без обращений в сеть.</li>
+      <li>Приложение <strong>не</strong> использует микрофон, геолокацию, камеру и файлы
+        устройства.</li>
     </ul>
 
-    <h2>2. Разрешения приложения</h2>
+    <h3>2. Разрешения Приложения</h3>
     <ul>
-        <li><strong>Работа в фоновом режиме (Foreground Service / Media Playback):</strong> исключительно для непрерывного воспроизведения звукового фона при выключенном экране.</li>
-        <li><strong>Уведомления (Post Notifications):</strong> для отображения мини-плеера управления звуком и таймером в шторке уведомлений.</li>
-        <li><strong>Интернет (Internet / Network State):</strong> исключительно для загрузки рекламных объявлений (звуковой генератор работает без интернета).</li>
+      <li><strong>Работа в фоновом режиме (Foreground Service / Media Playback)</strong> —
+        исключительно для непрерывного воспроизведения звукового фона при выключенном экране
+        и показа медиауведомления с управлением.</li>
+      <li><strong>Уведомления (Post Notifications)</strong> — медиауведомление с кнопками
+        воспроизведения и таймером (Android 13+).</li>
+    </ul>
+    <p>Приложение <strong>не запрашивает доступ в интернет</strong> и другие разрешения:</p>
+    <p>
+      <span class="pill-no">без INTERNET</span>
+      <span class="pill-no">без микрофона</span>
+      <span class="pill-no">без геолокации</span>
+      <span class="pill-no">без камеры</span>
+      <span class="pill-no">без файлов</span>
+    </p>
+
+    <h3>3. Поддержка разработчика (добровольно)</h3>
+    <p>В разделе «О приложении» есть ссылка <strong>«Поддержать разработчика»</strong>. Она
+    открывает страницу <strong>ЮMoney</strong>
+    (<a href="https://yoomoney.ru/to/4100119489439143" target="_blank" rel="noopener">yoomoney.ru/to/4100119489439143</a>)
+    в вашем браузере. Платёж обрабатывается ЮMoney по
+    <a href="https://yoomoney.ru/doc3" target="_blank" rel="noopener">своей политике конфиденциальности</a>;
+    Приложение не видит и не хранит платёжные данные. Поддержка полностью добровольна и
+    не влияет на функции Приложения.</p>
+
+    <h3>4. Передача данных третьим лицам</h3>
+    <p>Разработчик не собирает, не продаёт и не передаёт личные данные третьим лицам.
+    Передавать просто нечего: Приложение не собирает данные.</p>
+
+    <h3>5. Ваши права</h3>
+    <ul>
+      <li>Вы можете в любой момент удалить Приложение — все локальные данные (миксы,
+        пресеты, настройки) удаляются вместе с ним.</li>
+      <li>По любым вопросам о данных напишите Разработчику — ответим и поможем удалить
+        или изменить данные.</li>
     </ul>
 
-    <h2>3. Передача данных третьим лицам и ваши права</h2>
-    <p>Разработчик не собирает и не продаёт личные данные. Обработка рекламных данных регулируется Политикой Яндекса: <a href="https://yandex.ru" target="_blank">yandex.ru/legal/confidential</a>. Вы можете изменить решение о персонализации рекламы в настройках Приложения, сбросить рекламный ID в настройках Android или отозвать согласие, удалив Приложение.</p>
+    <h3>6. Изменения в Политике</h3>
+    <p>Актуальная редакция Политики всегда опубликована на этой странице. Существенные
+    изменения сопровождаются обновлением даты редакции.</p>
 
-    <h2>4. Контакты</h2>
-    <p>По всем вопросам пишите Разработчику: <strong>dyshekovdavid@yandex.ru</strong></p>
+    <h3>7. Контакты</h3>
+    <p>По всем вопросам пишите Разработчику:
+    <strong><a href="/cdn-cgi/l/email-protection#d7b3aea4bfb2bcb8a1b3b6a1beb397aeb6b9b3b2aff9a5a2"><span class="__cf_email__" data-cfemail="f4908d879c919f9b829095829d90b48d959a90918cda8681">[email&#160;protected]</span></a></strong></p>
+  </section>
+
+  <!-- ================= EN ================= -->
+  <section class="doc" id="en" lang="en">
+    <h2>Privacy Policy for the «EasyHz» App</h2>
+    <div class="effective">Edition of December 21, 2026 · Effective December 21, 2026</div>
+
+    <p>This Privacy Policy governs the processing of information in the mobile application
+    <strong>«EasyHz»</strong> (listed in app stores as <strong>«Конструктор шума»</strong> /
+    Sound Constructor; the «App»), provided by self-employed developer
+    <strong>Ruslan Dyshekov</strong>.</p>
+
+    <div class="note">
+      <strong>In short:</strong> the App collects no personal data, needs no internet access
+      and has no advertising. Everything you create stays on your device.
+    </div>
+
+    <h3>1. Information the App processes</h3>
+    <p>The App <strong>does not collect or transmit personal data</strong>. Everything you do
+    in the App — sound mixes, presets, timers, settings, language and theme choices — is
+    stored <strong>locally on your device</strong> (in the App's private storage) and never
+    sent anywhere.</p>
+    <ul>
+      <li>No account and no app backend.</li>
+      <li>No analytics, trackers or advertising SDKs.</li>
+      <li>All sound is synthesized by algorithms in real time on-device — no recordings,
+        no network calls.</li>
+      <li>The App does <strong>not</strong> use the microphone, location, camera or your
+        files.</li>
+    </ul>
+
+    <h3>2. App permissions</h3>
+    <ul>
+      <li><strong>Foreground Service (Media Playback)</strong> — solely to keep the ambient
+        sound playing when the screen is locked and to show the media notification with
+        controls.</li>
+      <li><strong>Notifications (Post Notifications)</strong> — the playback notification
+        with play/pause/stop and timer controls (Android 13+).</li>
+    </ul>
+    <p>The App requests <strong>no internet access</strong> and no other permissions:</p>
+    <p>
+      <span class="pill-no">no INTERNET</span>
+      <span class="pill-no">no microphone</span>
+      <span class="pill-no">no location</span>
+      <span class="pill-no">no camera</span>
+      <span class="pill-no">no files</span>
+    </p>
+
+    <h3>3. Supporting the developer (optional)</h3>
+    <p>Settings → About contains a <strong>«Support the developer»</strong> link. It opens
+    the <strong>YooMoney</strong> page
+    (<a href="https://yoomoney.ru/to/4100119489439143" target="_blank" rel="noopener">yoomoney.ru/to/4100119489439143</a>)
+    in your browser. Payments are processed by YooMoney under
+    <a href="https://yoomoney.ru/doc3" target="_blank" rel="noopener">its own privacy policy</a>;
+    the App never sees or stores payment data. Support is completely optional and does not
+    affect App features.</p>
+
+    <h3>4. Third parties</h3>
+    <p>The Developer does not collect, sell or share personal data with third parties.
+    There is nothing to share: the App collects no data.</p>
+
+    <h3>5. Your rights</h3>
+    <ul>
+      <li>You can uninstall the App at any time — all local data (mixes, presets, settings)
+        is removed together with it.</li>
+      <li>For any questions about your data, write to the Developer — we will help you
+        delete or change it.</li>
+    </ul>
+
+    <h3>6. Changes to this Policy</h3>
+    <p>The current edition of this Policy is always published on this page. Material changes
+    are reflected by updating the edition date.</p>
+
+    <h3>7. Contact</h3>
+    <p>For any questions, contact the Developer:
+    <strong><a href="/cdn-cgi/l/email-protection#c2a6bbb1aaa7a9adb4a6a3b4aba682bba3aca6a7baecb0b7"><span class="__cf_email__" data-cfemail="6d09141e050806021b090c1b04092d140c03090815431f18">[email&#160;protected]</span></a></strong></p>
+  </section>
+
+  <footer class="site">
+    <div class="rule"></div>
+    <div>© 2026 Дышеков Руслан Мухамедович · Ruslan Dyshekov</div>
+    <div>«EasyHz» · <a href="/cdn-cgi/l/email-protection#e4809d978c818f8b928085928d80a49d858a80819cca9691"><span class="__cf_email__" data-cfemail="1b7f6268737e70746d7f7a6d727f5b627a757f7e6335696e">[email&#160;protected]</span></a></div>
+  </footer>
+
 </div>
-
-<div class="card" lang="en">
-    <h1>Privacy Policy for «EasyHz»</h1>
-    <div class="date">Effective Date: December 17, 2026</div>
-    <p>This Privacy Policy governs the processing of information in the <strong>«EasyHz — Sound Mixer & Noise»</strong> mobile app, provided by independent developer <strong>Ruslan Dyshekov</strong>.</p>
-
-    <h2>1. Information We Process</h2>
-    <ul>
-        <li><strong>Audio & Local Preferences:</strong> The App works fully offline. All sound layers are procedurally synthesized in real time on your device. No audio is recorded, there is no app backend, and your saved mixes stay strictly on your device.</li>
-        <li><strong>Advertising Data (Yandex Mobile Ads):</strong> To keep the App free, we use the Yandex Mobile Ads SDK. Subject to your GDPR consent choices inside the App, the SDK may collect anonymized technical identifiers (Advertising ID / AAID), IP address (city/region level only, precise location tracking is disabled), device model, OS version, and ad interaction metrics.</li>
-    </ul>
-
-    <h2>2. App Permissions</h2>
-    <ul>
-        <li><strong>Foreground Service (Media Playback):</strong> solely to keep audio playing smoothly when the screen is locked.</li>
-        <li><strong>Notifications:</strong> solely to display media playback controls and timer status.</li>
-        <li><strong>Internet:</strong> solely to load advertisements (audio synthesis works offline).</li>
-    </ul>
-
-    <h2>3. Third Parties & Your Rights</h2>
-    <p>The Developer does not collect or sell personal data. Ad data processing is governed by Yandex's Privacy Policy: <a href="https://yandex.ru" target="_blank">yandex.ru/legal/confidential</a>. You can update your ad consent in the App settings, reset your Advertising ID in Android settings, or delete the App at any time.</p>
-
-    <h2>4. Contact Information</h2>
-    <p>Developer contact email: <strong>dyshekovdavid@yandex.ru</strong></p>
-</div>
-
-</body>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d42a4628d3d28e',t:'MTc5NzgyNzU2OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d42a4628d3d28e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
